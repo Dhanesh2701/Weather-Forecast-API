@@ -1,0 +1,3 @@
+customtkinter
+requests
+API-Key From openweather website
